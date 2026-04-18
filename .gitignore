@@ -1,0 +1,92 @@
+# ======================
+# DEPENDENCIES
+# ======================
+node_modules/
+
+# backend env
+backend/.env
+backend/node_modules
+
+# database
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+frontend/.env
+frontend/node_modules
+
+# ======================
+# BUILD OUTPUT (FE + BE)
+# ======================
+dist/
+build/
+out/
+dist-ssr/
+
+# ======================
+# LOGS
+# ======================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ======================
+# ENV FILES (QUAN TRỌNG)
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE / EDITORS
+# ======================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*
+
+# ======================
+# TEST / COVERAGE
+# ======================
+coverage/
+.nyc_output/
+
+# ======================
+# TEMP FILES
+# ======================
+tmp/
+temp/
+.temp/
+.tmp/
+
+# ======================
+# RUNTIME / PROCESS FILES
+# ======================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ======================
+# DATABASE FILES (local dev)
+# ======================
+*.sqlite
+*.db
+
+# ======================
+# DEBUG / REPORTS
+# ======================
+report.*.json
